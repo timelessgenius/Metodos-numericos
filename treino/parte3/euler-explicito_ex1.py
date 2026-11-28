@@ -22,3 +22,30 @@ for i in range(n):
 
 for i in range(n+1):
     print(i,ts[i],us[i])
+
+
+# ---------------- gráfico ----------------
+import matplotlib.pyplot as plt
+
+# solução exata (só vale para u' = u - t, u(0) = 2): u(t) = t + 1 + e^t
+t_fino = np.linspace(ts[0], ts[-1], 200)
+u_exato = t_fino + 1 + np.exp(t_fino)
+
+fig, ax = plt.subplots(figsize=(8, 5))
+ax.plot(t_fino, u_exato, color="#257de0", linewidth=2, label="Solução exata")
+ax.plot(ts, us, "-o", color="#f47230", linewidth=2, markersize=8,
+        markeredgecolor="white", markeredgewidth=2, label=f"Euler explícito (h = {h})")
+
+ax.set_title("Euler explícito: u' = u - t, u(0) = 2", loc="left", color="#191919")
+ax.set_xlabel("t", color="#666666")
+ax.set_ylabel("u(t)", color="#666666")
+ax.tick_params(colors="#666666")
+ax.grid(True, color="#e5e5e5", linewidth=0.8)
+for lado in ["top", "right"]:
+    ax.spines[lado].set_visible(False)
+for lado in ["left", "bottom"]:
+    ax.spines[lado].set_color("#cccccc")
+ax.legend(frameon=False)
+
+plt.tight_layout()
+plt.show()
