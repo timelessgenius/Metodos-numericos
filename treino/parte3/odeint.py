@@ -1,5 +1,7 @@
 from scipy.integrate import odeint
 import numpy as np
+import matplotlib.pyplot as plt
+
 
 def f(t,u,v):
     return u + v + 3*t
@@ -29,7 +31,6 @@ for i in range (n):
 ans = odeint(func, [u0,v0], ts)
 
 # ---------------- gráfico ----------------
-import matplotlib.pyplot as plt
 
 fig, ax = plt.subplots(figsize=(8, 5))
 

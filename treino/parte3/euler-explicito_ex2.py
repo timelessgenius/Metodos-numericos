@@ -1,4 +1,5 @@
 import numpy as np 
+import matplotlib.pyplot as plt
 
 def f(t,u,v):
     return u + v + 3*t
@@ -31,7 +32,6 @@ for i in range(n+1):
 
 
 # ---------------- gráfico ----------------
-import matplotlib.pyplot as plt
 
 fig, ax = plt.subplots(figsize=(8, 5))
 ax.plot(ts, us, "-o", color="#257de0", linewidth=2, markersize=8,

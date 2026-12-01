@@ -1,4 +1,5 @@
 import numpy as np 
+import matplotlib.pyplot as plt
 
 def f(t ,u):
     return u - t
@@ -25,7 +26,6 @@ for i in range(n+1):
 
 
 # ---------------- gráfico ----------------
-import matplotlib.pyplot as plt
 
 # solução exata (só vale para u' = u - t, u(0) = 2): u(t) = t + 1 + e^t
 t_fino = np.linspace(ts[0], ts[-1], 200)
