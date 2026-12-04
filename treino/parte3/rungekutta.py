@@ -1,9 +1,6 @@
 import numpy as np
 import matplotlib.pyplot as plt
 
-
-
-
 def f(t,y):
     x1, x2, x3, v1, v2, v3 = y
     return np.array([v1,v2,v3,(m1*g + k2*(x2 - x1) - k1*x1)/m1,(m2*g + k3*(x3 - x2) + k2*(x1 - x2))/m2,(m3*g + k3*(x2 - x3))/m3])

@@ -2,7 +2,6 @@ from scipy.integrate import odeint
 import numpy as np
 import matplotlib.pyplot as plt
 
-
 m1 = 60
 m2 = 70
 m3 = 80
@@ -24,7 +23,6 @@ def f3(t,x1,x2,x3):
 def func(Y,t):
     x1, x2, x3, v1, v2, v3 = Y
     return [v1, v2, v3, f1(t,x1,x2,x3), f2(t,x1,x2,x3), f3(t,x1,x2,x3)]
-
 
 t0 = 0
 tf = 30
